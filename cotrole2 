@@ -1,0 +1,32 @@
+#include <iostream> 
+using namespace std;  
+int main () 
+ {
+ double a , b , c ; 
+  cout << " entrez les coefficients a , b , c : 1 2 3" ; 
+  cin >> a >> b >> c ; 
+    
+    char symbole ;
+    cout << "entrez le symbole (Q pour valeur 17) :"; 
+    cin >> symbole ; 
+     
+     if ( symbole == 'Q' ) 
+     {  
+         double prix , remise ;
+         cout << " entrez le prix des l'achat : 250 " ; 
+         cin >> prix ;
+         cout << " entrez le pourcentage de remise (%) : 20 "; 
+         cin >> remise ; 
+          
+         double prixfinal = prix - (prix * remise / 100.0); 
+         
+         cout <<" le prix a payer apres une remise de "<< 
+     }
+     
+      else { 
+          cout << "symbole non reconnu pour cette variante." << endl; 
+      } 
+      
+       return 0; 
+       
+     } 
