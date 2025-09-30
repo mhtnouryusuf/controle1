@@ -1,0 +1,22 @@
+#include <iostream> 
+using namespace std;  
+int main () 
+{ 
+   // declaratoin de la  variation 
+   double x = 2;  
+     
+     // demander de la valeure x 
+      cout << " entre la valeur de x :" ; 
+      cin >> x ; 
+       
+       //calcul directe de l'expression  8(6x - 7 ) -7x 
+       
+       double  resulta = 8 * (6 * x - 7 ) -7 * x ; 
+        
+        
+        //affichage de resulta  
+        cout << " le resulta de l'expretion 8(6x - 7) - 7x est : " << resulta << endl; 
+        
+         return 0; 
+    
+    }
